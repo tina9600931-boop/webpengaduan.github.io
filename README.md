@@ -1,1 +1,1 @@
-
+Aplikasi web untuk memfasilitasi masyarakat dalam menyampaikan pengaduan terkait pelayanan di Dinas Kependudukan dan Pencatatan Sipil Kabupaten Aceh Tengah. Sistem ini bertujuan meningkatkan kualitas pelayanan publik, transparansi, dan efisiensi penanganan pengaduan.
